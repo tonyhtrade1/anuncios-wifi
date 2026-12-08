@@ -1,10 +1,10 @@
-v=1796753953180
+v=1796754827803
 nome=distribuidora ice cold
 seg=20
 min=3
 down=2M
 up=2M
-portal=1
+portal=2
 img=t6tpkozl0-mxezvnlg.jpg;20261208;0
 img=xrpmxppcs-mxf0alo4.jpg;20261208;0
 img=12kvc5tzo-mxf0qtzo0.jpg;20261208;0
