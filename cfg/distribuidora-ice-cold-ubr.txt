@@ -1,0 +1,7 @@
+v=1796752090115
+nome=distribuidora ice cold
+seg=12
+min=7
+down=2M
+up=2M
+portal=1
