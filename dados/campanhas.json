@@ -24,5 +24,20 @@
   "pausada": false,
   "arquivo": "xrpmxppcs-mxf0alo4.jpg",
   "criada": "2026-12-08"
+ },
+ {
+  "id": "nnprvfqub",
+  "nome": "gelo de sabor",
+  "cliente": "",
+  "inicio": "2026-12-08",
+  "fim": "",
+  "locais": [
+   "distribuidora-ice-cold-ubr"
+  ],
+  "pausada": false,
+  "arquivos": [
+   "nnprvfqub-mxf8oqub0.jpg"
+  ],
+  "criada": "2026-12-08"
  }
 ]
