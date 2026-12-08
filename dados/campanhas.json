@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "id": "t6tpkozl0",
+  "nome": "copao",
+  "cliente": "",
+  "inicio": "2026-12-08",
+  "fim": "",
+  "locais": [
+   "distribuidora-ice-cold-ubr"
+  ],
+  "pausada": false,
+  "arquivo": "t6tpkozl0-mxezuzl0.jpg",
+  "criada": "2026-12-08"
+ }
+]
