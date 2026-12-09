@@ -1,5 +1,5 @@
 {
- "portal": 2,
+ "portal": 3,
  "form": "https://docs.google.com/forms/d/e/1FAIpQLSf0DgyMB9yRTq-TeCtRa4N_nj6Mlj0ACkTXpQ6wi_lLoTULJw/formResponse",
  "campos": {
   "local": "entry.509836486",
@@ -7,7 +7,23 @@
   "uni": "entry.2036194128",
   "camp": "entry.549118924",
   "up": "entry.868056548",
-  "ver": "entry.2036148532"
+  "ver": "entry.2036148532",
+  "con": "entry.837945628",
+  "nav": "entry.617331301"
  },
- "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTa4GalDJ9iSzizcm8EtRj3KZuu2lEbiTk1c8dpo4HaPxuHjkHVHmi0CHHSaIzggRXEAhu0yy8VGUuo/pub?gid=67714225&single=true&output=csv"
+ "csv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTa4GalDJ9iSzizcm8EtRj3KZuu2lEbiTk1c8dpo4HaPxuHjkHVHmi0CHHSaIzggRXEAhu0yy8VGUuo/pub?gid=67714225&single=true&output=csv",
+ "aovivo": "https://script.google.com/macros/s/AKfycbwRALz0swn8nXVNXzU-BmkQf0OxZMtaWWun1InfIMYUKGrAfllc8f-92s4WB4qDHXRhPQ/exec",
+ "chave": "b0ae21dd5b0d761b",
+ "reg": {
+  "form": "https://docs.google.com/forms/d/e/1FAIpQLSd7pFk-Zvb45uGwiLut2_-cNGPFQos1I-hXpz2HSIhC7vtgfQ/formResponse",
+  "planilha": "https://docs.google.com/spreadsheets/d/1OjA6oT8_gp-Hr7lw38W6KJzdA_fXDoF1XqrPjzer_tA/edit",
+  "e": {
+   "local": "entry.816825857",
+   "evento": "entry.2055874799",
+   "mac": "entry.1565918532",
+   "ip": "entry.1038728778",
+   "wan": "entry.1797658776",
+   "hora": "entry.1156694507"
+  }
+ }
 }
