@@ -1,5 +1,22 @@
 {
- "camps": [],
+ "camps": [
+  {
+   "id": "r1941f50c",
+   "nome": "Teste",
+   "inicio": "",
+   "fim": "",
+   "arquivos": [
+    "teste-resp-x-r1941f50c-0.jpg"
+   ],
+   "horas": {
+    "teste-resp-x-r1941f50c-0.jpg": {
+     "de": "18:00",
+     "ate": "23:00"
+    }
+   },
+   "criada": "2026-12-11"
+  }
+ ],
  "min": 15,
  "down": "3M",
  "up": "1M"
