@@ -1,8 +1,7 @@
-v=1796995715610
+v=1796995725094
 nome=TESTE responsável
 seg=12
 min=15
 down=3M
 up=1M
 portal=4
-img=teste-resp-x-r1941f50c-0.jpg;0;0;1800;2300
