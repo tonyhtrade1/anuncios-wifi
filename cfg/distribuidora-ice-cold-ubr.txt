@@ -1,9 +1,9 @@
-v=1797027857693
+v=1797030562660
 nome=distribuidora ice cold
 seg=15
 min=5
-down=3M
-up=3M
+down=5M
+up=5M
 portal=4
 img=t6tpkozl0-mxezvnlg.jpg;20261208;0
 img=xrpmxppcs-mxf0alo4.jpg;20261208;0
