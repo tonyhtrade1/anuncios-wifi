@@ -5,8 +5,8 @@
   "endereco": "",
   "seg": 15,
   "min": 5,
-  "down": "3M",
-  "up": "3M",
+  "down": "5M",
+  "up": "5M",
   "link": "",
   "linktxt": "",
   "resp": false
