@@ -1,0 +1,7 @@
+v=1796995703460
+nome=TESTE responsável
+seg=12
+min=7
+down=
+up=
+portal=4
