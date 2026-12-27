@@ -3,7 +3,7 @@
   "id": "distribuidora-ice-cold-ubr",
   "nome": "distribuidora ice cold",
   "endereco": "",
-  "seg": 30,
+  "seg": 10,
   "min": 5,
   "down": "7M",
   "up": "7M",
