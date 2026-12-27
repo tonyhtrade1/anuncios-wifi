@@ -1,6 +1,6 @@
-v=1798406311360
+v=1798406353752
 nome=distribuidora ice cold
-seg=30
+seg=10
 min=5
 down=7M
 up=7M
