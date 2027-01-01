@@ -1,0 +1,7 @@
+v=1798823497516
+nome=padariasonho
+seg=10
+min=7
+down=5
+up=5
+portal=4
