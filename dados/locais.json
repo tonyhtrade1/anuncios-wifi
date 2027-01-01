@@ -12,19 +12,5 @@
   "resp": true,
   "wifi": true,
   "tv": true
- },
- {
-  "id": "padariasonho-19l",
-  "nome": "padariasonho",
-  "endereco": "",
-  "seg": 10,
-  "min": 7,
-  "down": "5",
-  "up": "5",
-  "link": "",
-  "linktxt": "",
-  "resp": true,
-  "wifi": true,
-  "tv": false
  }
 ]
