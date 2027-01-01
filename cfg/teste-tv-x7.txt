@@ -1,0 +1,7 @@
+v=1798813474684
+nome=TESTE TV
+seg=12
+min=7
+down=
+up=
+portal=4
