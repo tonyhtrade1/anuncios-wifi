@@ -12,5 +12,19 @@
   "resp": true,
   "wifi": true,
   "tv": true
+ },
+ {
+  "id": "teste-tv-x7",
+  "nome": "Teste TV",
+  "endereco": "",
+  "seg": 10,
+  "min": 7,
+  "down": "",
+  "up": "",
+  "link": "",
+  "linktxt": "",
+  "resp": true,
+  "wifi": false,
+  "tv": true
  }
 ]
