@@ -1,7 +1,0 @@
-v=1798815878634
-nome=Teste TV
-seg=10
-min=7
-down=
-up=
-portal=4
