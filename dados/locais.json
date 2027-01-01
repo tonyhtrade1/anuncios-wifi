@@ -16,7 +16,10 @@
    "on": true,
    "cidade": "Brasília",
    "lat": -15.7797,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "modo": "tela",
+   "cada": 3,
+   "dur": 10
   }
  }
 ]
