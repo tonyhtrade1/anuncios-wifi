@@ -1,7 +1,7 @@
-v=1798830266658
+v=1798830387176
 nome=distribuidora ice cold
 seg=10
-min=7
+min=5
 down=7M
 up=7M
 portal=4
