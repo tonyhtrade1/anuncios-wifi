@@ -1,21 +1,4 @@
 {
  "camps": [],
- "tv": [
-  {
-   "id": "tcd20f367",
-   "nome": "Promo teste",
-   "inicio": "",
-   "fim": "",
-   "de": "",
-   "ate": "",
-   "itens": [
-    {
-     "k": "l/teste-tv-x7/tn1tgqg.jpg",
-     "t": "i",
-     "d": 8
-    }
-   ],
-   "criada": "2027-01-01"
-  }
- ]
+ "tv": []
 }
