@@ -10,5 +10,18 @@
   "link": "",
   "linktxt": "",
   "resp": true
+ },
+ {
+  "id": "teste-tv-x7",
+  "nome": "TESTE TV",
+  "endereco": "",
+  "seg": 12,
+  "min": 7,
+  "down": "",
+  "up": "",
+  "link": "",
+  "linktxt": "",
+  "wifi": false,
+  "tv": true
  }
 ]
