@@ -11,6 +11,12 @@
   "linktxt": "",
   "resp": true,
   "wifi": true,
-  "tv": true
+  "tv": true,
+  "relogio": {
+   "on": true,
+   "cidade": "Brasília",
+   "lat": -15.7797,
+   "lon": -47.9297
+  }
  }
 ]
