@@ -2,5 +2,24 @@
  "camps": [],
  "min": 7,
  "down": "7M",
- "up": "7M"
+ "up": "7M",
+ "tv": [
+  {
+   "id": "ta95c647c",
+   "nome": "Copao",
+   "inicio": "2027-01-01",
+   "fim": "",
+   "de": "",
+   "ate": "",
+   "itens": [
+    {
+     "k": "l/distribuidora-ice-cold-ubr/mydd4condvzy.mp4",
+     "t": "v",
+     "d": 10,
+     "n": "Copao"
+    }
+   ],
+   "criada": "2027-01-01"
+  }
+ ]
 }
