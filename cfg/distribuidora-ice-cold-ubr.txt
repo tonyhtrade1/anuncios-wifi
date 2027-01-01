@@ -1,4 +1,4 @@
-v=1798822853157
+v=1798823495813
 nome=distribuidora ice cold
 seg=10
 min=7
