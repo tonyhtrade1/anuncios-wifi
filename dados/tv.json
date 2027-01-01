@@ -1,0 +1,24 @@
+[
+ {
+  "id": "testex7",
+  "nome": "Teste",
+  "cliente": "",
+  "inicio": "",
+  "fim": "",
+  "de": "",
+  "ate": "",
+  "locais": [
+   "teste-tv-x7"
+  ],
+  "pausada": false,
+  "itens": [
+   {
+    "k": "tv/testex7-myd33ck4.jpg",
+    "t": "i",
+    "d": 8,
+    "n": "teste"
+   }
+  ],
+  "criada": "2027-01-01"
+ }
+]
