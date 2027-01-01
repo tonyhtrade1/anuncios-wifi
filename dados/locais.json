@@ -9,6 +9,8 @@
   "up": "7M",
   "link": "",
   "linktxt": "",
-  "resp": true
+  "resp": true,
+  "wifi": true,
+  "tv": true
  }
 ]
