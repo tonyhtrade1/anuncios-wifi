@@ -25,7 +25,7 @@
  "grade": {
   "hora": {
    "on": true,
-   "cada": 1,
+   "cada": 3,
    "dur": 15,
    "dias": [
     0,
@@ -39,7 +39,7 @@
   },
   "noticias": {
    "on": true,
-   "cada": 1,
+   "cada": 5,
    "dur": 16,
    "dias": [
     0,
@@ -52,7 +52,7 @@
    "fonte": "ultimasnoticias"
   },
   "futebol": {
-   "on": true,
+   "on": false,
    "cada": 1,
    "dur": 15,
    "dias": [
@@ -66,7 +66,7 @@
   },
   "horoscopo": {
    "on": true,
-   "cada": 1,
+   "cada": 2,
    "dur": 16,
    "dias": [
     0,
