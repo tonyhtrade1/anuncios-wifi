@@ -20,6 +20,30 @@
    "modo": "tela",
    "cada": 3,
    "dur": 10
+  },
+  "grade": {
+   "hora": {
+    "on": true,
+    "cada": 3,
+    "dur": 10,
+    "modo": "tela"
+   },
+   "noticias": {
+    "on": true,
+    "cada": 5,
+    "dur": 16,
+    "fonte": "ultimasnoticias"
+   },
+   "futebol": {
+    "on": true,
+    "cada": 10,
+    "dur": 15
+   },
+   "horoscopo": {
+    "on": true,
+    "cada": 15,
+    "dur": 16
+   }
   }
  }
 ]
