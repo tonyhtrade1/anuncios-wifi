@@ -25,25 +25,57 @@
  "grade": {
   "hora": {
    "on": true,
-   "cada": 3,
-   "dur": 10,
+   "cada": 1,
+   "dur": 15,
+   "dias": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "modo": "tela"
   },
   "noticias": {
    "on": true,
-   "cada": 5,
+   "cada": 1,
    "dur": 16,
+   "dias": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
    "fonte": "ultimasnoticias"
   },
   "futebol": {
    "on": true,
-   "cada": 10,
-   "dur": 15
+   "cada": 1,
+   "dur": 15,
+   "dias": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   },
   "horoscopo": {
    "on": true,
-   "cada": 15,
-   "dur": 16
+   "cada": 1,
+   "dur": 16,
+   "dias": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
   }
  }
 }
