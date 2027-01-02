@@ -20,6 +20,29 @@
     }
    ],
    "criada": "2027-01-01"
+  },
+  {
+   "id": "tba934044",
+   "nome": "publi",
+   "inicio": "2027-01-02",
+   "fim": "",
+   "de": "",
+   "ate": "",
+   "itens": [
+    {
+     "k": "l/distribuidora-ice-cold-ubr/myegs5xy89yr.mp4",
+     "t": "v",
+     "d": 10,
+     "n": "antarctica 269ml tv"
+    },
+    {
+     "k": "l/distribuidora-ice-cold-ubr/myegsbu2r21u.mp4",
+     "t": "v",
+     "d": 10,
+     "n": "wifi gratis tv"
+    }
+   ],
+   "criada": "2027-01-02"
   }
  ],
  "grade": {
